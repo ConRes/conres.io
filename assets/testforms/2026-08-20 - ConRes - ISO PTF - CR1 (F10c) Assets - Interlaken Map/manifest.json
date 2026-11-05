@@ -21,6 +21,12 @@
             }
         }
     },
+    "colorSpaces": {
+        "sRGB": { "type": "RGB", "profile": "../profiles/sRGB IEC61966-2.1.icc" },
+        "sGray": { "type": "Gray", "profile": "../profiles/sGray.icc" },
+        "Lab": { "type": "Lab", "profile": "Lab" },
+        "SepK": { "type": "DeviceN", "optional": true}
+    },
     "assets": [
         { "asset": "CR21", "colorSpace": "sRGB", "barcodes": [ { "type": "QR" } ] },
         { "asset": "CR21", "colorSpace": "sGray", "barcodes": [ { "type": "QR" } ] },
@@ -172,12 +178,6 @@
             ]
         }
     ],
-    "colorSpaces": {
-        "sRGB": { "type": "RGB", "profile": "../profiles/sRGB IEC61966-2.1.icc" },
-        "sGray": { "type": "Gray", "profile": "../profiles/sGray.icc" },
-        "Lab": { "type": "Lab", "profile": "Lab" },
-        "SepK": { "type": "DeviceN" }
-    },
     "docket": {
         "colorSpace": "sRGB",
         "slug": "Standard Slug",
